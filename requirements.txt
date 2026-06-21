@@ -1,0 +1,7 @@
+# 书店图书管理系统 - Python依赖包
+# Web框架
+Flask==2.3.2
+# MySQL数据库连接
+mysql-connector-python==8.0.33
+# 生产服务器（可选）
+gunicorn==21.2.0
