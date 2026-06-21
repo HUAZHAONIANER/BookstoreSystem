@@ -1,0 +1,39 @@
+﻿# Python venv
+venv/
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Pycache
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# SSL certificates
+*.pem
+*.key
